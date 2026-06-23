@@ -1,0 +1,6 @@
+aiohttp>=3.9
+PyYAML>=6.0
+playwright>=1.44      # collecte Winamax (headless) — penser à `playwright install chromium`
+# Publishers (ajoutés quand on attaque la diffusion) :
+# discord.py>=2.3
+# python-telegram-bot>=21

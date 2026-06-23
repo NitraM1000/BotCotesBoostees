@@ -1,0 +1,13 @@
+# Liste des bookmakers et activation.
+# Ajouter un bookmaker = créer adapters/<nom>.py puis ajouter une entrée ici.
+# Les options (hors `enabled`) sont passées telles quelles au constructeur
+# de l'adaptateur via **options.
+
+bookmakers:
+  winamax:
+    enabled: true
+    # url: https://www.winamax.fr/paris-sportifs/sports/100000  # page Cotes boostées (défaut)
+    # storage_state: secrets/winamax_state.json  # cookies d'un vrai navigateur si le WAF bloque le headless
+
+  betclic:
+    enabled: false
